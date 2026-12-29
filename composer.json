@@ -2,7 +2,7 @@
     "name": "hankchen/php-canvas-image-renderer",
     "description": "intervention/image v4 bitmap renderer backend for hankchen/php-canvas-next",
     "type": "library",
-    "license": "MIT",
+    "license": "proprietary",
     "keywords": ["canvas", "image", "gd", "imagick", "intervention-image"],
     "homepage": "https://github.com/HankChenCH/php-canvas-image-renderer",
     "autoload": {
